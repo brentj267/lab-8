@@ -1,0 +1,44 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+body{
+    font-family:'Times New Roman', Times, serif'
+    ;
+    color:white;
+    background-color: blue;
+    text-align: center;
+}
+header{
+background-color: green;
+color:white;
+padding: 10px;
+text-align: center;
+}
+nav{
+    float: left;
+    width:200px;
+    height: 400px;
+    background-color:red
+}
+aside{
+    clear:both
+}
+#dice{
+    font-size:80px;
+    text-align:center;
+    margin:20px 0;
+    font-weight: bold;
+}
+button{
+    font-size:20px;
+    padding:10px 20px;
+    background-color: green;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+button:hover{
+    background-color: darkgreen;
+}
